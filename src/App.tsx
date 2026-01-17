@@ -1,5 +1,6 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import Home from "./pages/Home";
 import ActiveSectionContextProvider from "./context/active-section-context";
 import ThemeContextProvider from "./context/theme-context";
@@ -21,6 +22,7 @@ function App() {
           </LanguageContextProvider>
         </ThemeContextProvider>
       </BrowserRouter>
+      <Analytics />
     </>
   );
 }
